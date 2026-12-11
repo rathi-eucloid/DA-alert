@@ -8,11 +8,11 @@
     "brand_name": "Samsung",
     "brand_page_url": "https://www.amazon.com/stores/Samsung/page/F50AFABA-4CDE-4A95-84D0-CA4C61819FEB?lp_asin=B0BN4XG1Y2&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
     "breadcrumbs": "",
-    "price": "$2,084.34",
-    "price_value": 2084.34,
+    "price": "$1,997.59",
+    "price_value": 1997.59,
     "currency": "USD",
     "list_price": "$2,234.63",
-    "discount_percent": "-7%",
+    "discount_percent": "-11%",
     "unit_price": "",
     "subscribe_save_price": "",
     "coupon": "",
@@ -35,16 +35,16 @@
     ],
     "variants": [],
     "availability": "Only 20 left in stock - order soon.",
-    "delivery_date": "December 11 - 14",
+    "delivery_date": "December 14 - 15",
     "fastest_delivery_date": "",
     "ships_from": "AAA_Appliance",
     "seller_name": "AAA_Appliance",
     "seller_page_url": "https://www.amazon.com/gp/help/seller/at-a-glance.html/ref=dp_merchant_link?ie=UTF8&seller=A10HLORM3B3SKO&asin=B0BN4XG1Y2&ref_=dp_merchant_link",
     "returns": "Returnable until Jan 31, 2027",
     "other_sellers": {
-      "text": "New (4) from $2,084.34 & FREE Delivery",
+      "text": "New (4) from $1,997.59 & FREE Delivery",
       "count": 4,
-      "from_price": "$2,084.34",
+      "from_price": "$1,997.59",
       "url": "https://www.amazon.com/gp/offer-listing/B0BN4XG1Y2/ref=dp_olp_NEW_mbc?ie=UTF8&condition=NEW"
     },
     "images": [
@@ -60,13 +60,23 @@
     ],
     "videos": [
       {
-        "title": "We love our modern Samsung fridge",
-        "duration_seconds": 19,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/5ea7adc5-bb62-40c8-b534-38204f3987ad/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0e364be100b84da2b38535743c2d7885",
-        "thumbnail": "https://m.media-amazon.com/images/I/A1DfG85ETTL.jpg",
-        "creator": "MS. B's Favorite Exotic Thingz",
-        "creator_store_url": "https://www.amazon.com/shop/favoritethingz",
+        "title": "Beverage center feature is amazing",
+        "duration_seconds": 98,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/8103a641-8c38-4921-9525-1683deb3f0f0/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0e0f4acbad6f42ce9f37ded041cd67e6",
+        "thumbnail": "https://m.media-amazon.com/images/I/71Pv9wnPXNL.jpg",
+        "creator": "Kasey Petersen",
+        "creator_store_url": "https://www.amazon.com/shop/mama-kasey",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "Best Refrigerator Obsessed",
+        "duration_seconds": 128,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/26bcdcd7-fa4e-40df-bab5-62604f8ff99e/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0f73e1cf8cfd404c94a43a2f82dcf166",
+        "thumbnail": "https://m.media-amazon.com/images/I/61o7QwbrgFL.jpg",
+        "creator": "Love Yoga Life - Megan",
+        "creator_store_url": "https://www.amazon.com/shop/loveyogalife8",
         "creator_type": "Influencer"
       },
       {
@@ -80,63 +90,23 @@
         "creator_type": "Influencer"
       },
       {
-        "title": "Honest Must Haves with TexasMel65! SamSung Bespoke Fridge!",
-        "duration_seconds": 216,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/9b81b46b-6279-48e1-bc81-a44c30a94786/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0eec72c27a094c109de70b8cf8c39f5b",
-        "thumbnail": "https://m.media-amazon.com/images/I/619lx8PwWlL.jpg",
-        "creator": "TexasMel65",
-        "creator_store_url": "https://www.amazon.com/shop/melodythorson0",
+        "title": "Great feature review of Samsung refrigerator",
+        "duration_seconds": 105,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/cfe0cad9-7073-4339-a441-d3a731d3d0da/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0c204fe87a644384b611cec01747c442",
+        "thumbnail": "https://m.media-amazon.com/images/I/91L7B4qvuJL.jpg",
+        "creator": "✅ Andies Family Reviews",
+        "creator_store_url": "https://www.amazon.com/shop/kookiesadventures",
         "creator_type": "Influencer"
       },
       {
-        "title": "Review after 2 years using this 29 cubic foot Refrigerator",
-        "duration_seconds": 146,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/7ccf24a0-6aaa-4535-bae7-052d14a58917/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/05e8333ac36944a7ac5cbdd41ccba058",
-        "thumbnail": "https://m.media-amazon.com/images/I/61KMa0rhzTL.jpg",
-        "creator": "Tracey & Brayden",
-        "creator_store_url": "https://www.amazon.com/shop/coolgrammy59",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "Honest review of the Samsung Bespoke Fridge!",
-        "duration_seconds": 184,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/6526d3fb-4c8a-4e08-9701-05799b74f9b4/default.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0c76241134a0453ca9b9cc96e09483cf",
-        "thumbnail": "https://m.media-amazon.com/images/I/C1v4MHYdEKL.png",
-        "creator": "Lindsey Nielsen",
-        "creator_store_url": "https://www.amazon.com/shop/lindseynielsen",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "See this awesome refrigerator in my house!",
-        "duration_seconds": 35,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/e551fcd1-189b-48f2-b284-cef61f2f16e7/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/00966707c0ef40088fb55ad244af7b36",
-        "thumbnail": "https://m.media-amazon.com/images/I/61RhL3rt--L.jpg",
-        "creator": "Samantha Milazzo",
-        "creator_store_url": "https://www.amazon.com/shop/geri1031",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "Samsung Bespoke Fridge Tour",
-        "duration_seconds": 36,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/35ac056a-1c05-48ed-97fd-41975a6d170a/default.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0db10e127efe421a8948e2dfa20b1c84",
-        "thumbnail": "https://m.media-amazon.com/images/I/51Js+tzaYbL.jpg",
-        "creator": "Digital Finds",
-        "creator_store_url": "https://www.amazon.com/shop/jd-3d",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "The beverage station alone is worth it!",
-        "duration_seconds": 161,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/8f08a391-e9d7-4ba1-af3c-a7ecc0d06aa9/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0b7cd71748874172a47ae3415cf98db3",
-        "thumbnail": "https://m.media-amazon.com/images/I/61jzgZJ376L.jpg",
-        "creator": "⭐️ Reviews by Megan ⭐️ @primeandparenting",
-        "creator_store_url": "https://www.amazon.com/shop/phoebe_phoenixgoldenlife",
+        "title": "Beautiful, spacious, and functional refrigerator!",
+        "duration_seconds": 55,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/94d25557-bb4f-4d27-9a5f-9492f3fdd276/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/05ac7c62296240f7ad685209ebe71f0b",
+        "thumbnail": "https://m.media-amazon.com/images/I/713h-La-1eL.png",
+        "creator": "Brittany Yeargan",
+        "creator_store_url": "https://www.amazon.com/shop/thelittlehouse_airbnb",
         "creator_type": "Influencer"
       },
       {
@@ -150,13 +120,43 @@
         "creator_type": "Influencer"
       },
       {
-        "title": "Spacious, Quiet, and So Easy to Organize",
-        "duration_seconds": 105,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/a889af22-e733-4a80-97a1-1cbf4e77a1ba/default.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0a10eb83701d42d1a2d3a67c7da08f53",
-        "thumbnail": "https://m.media-amazon.com/images/I/91dgu1goC6L.jpg",
-        "creator": "✅ Jessica’s Curated Comforts & Clever Find",
-        "creator_store_url": "https://www.amazon.com/shop/jessica.thrive.mo",
+        "title": "Amazing Bespoke Freezer Drawer!",
+        "duration_seconds": 42,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/07ca716e-dbc8-4228-9eb9-a50938a75c78/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0885801237914707aec8a54b333122cd",
+        "thumbnail": "https://m.media-amazon.com/images/I/41DwqKiv2oL.jpg",
+        "creator": "Digital Finds",
+        "creator_store_url": "https://www.amazon.com/shop/jd-3d",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "Amazing fridge with tons of storage!!",
+        "duration_seconds": 51,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/f869179a-72c4-4daa-990a-08381c234d1b/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/07cb1351cffd4dd991da7e4249a50448",
+        "thumbnail": "https://m.media-amazon.com/images/I/61Aj8NYArkL.jpg",
+        "creator": "Candi Jobe",
+        "creator_store_url": "https://www.amazon.com/shop/candi86",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "Samsung 29 Cu. Ft. Bespoke Fridge | REAL Kitchen Tour and Features",
+        "duration_seconds": 317,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/91f6c187-e548-44f4-847f-fe112003e989/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/03c785f1b7d94db7a9ae7db8df6e34b0",
+        "thumbnail": "https://m.media-amazon.com/images/I/71FMirHG79L.jpg",
+        "creator": "christa's lifestyle finds",
+        "creator_store_url": "https://www.amazon.com/shop/christaugc1",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "I love my Samsung bespoke refrigerator",
+        "duration_seconds": 109,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/885b85eb-f80e-4513-9b4c-125ac786d63e/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/08a947fd6eb742d1804f2c61f9b32173",
+        "thumbnail": "https://m.media-amazon.com/images/I/81-EPe1xzFL.jpg",
+        "creator": "Ashley Campbell",
+        "creator_store_url": "https://www.amazon.com/shop/ashleycampbell",
         "creator_type": "Influencer"
       }
     ],
@@ -230,7 +230,7 @@
     "customer_review_summary": "",
     "customer_review_aspects": [],
     "top_reviews": [],
-    "scrape_time": "2026-12-10 08:30"
+    "scrape_time": "2026-12-11 10:59"
   },
   "https://www.amazon.com/dp/B0BDKG5H98?lv=shuf&channelId=500&plpRedirect=mhFallback": {
     "search_source": "https://www.amazon.com/dp/B0BDKG5H98?lv=shuf&channelId=500&plpRedirect=mhFallback",
@@ -281,23 +281,13 @@
     ],
     "videos": [
       {
-        "title": "WATCH BEFORE YOU BUY- is this fridge worth the price??",
-        "duration_seconds": 57,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/331f93be-805d-471b-8109-288c258d8327/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0b8edeabe92945f09d99a816c46576b0",
-        "thumbnail": "https://m.media-amazon.com/images/I/617Ahl7llVL.jpg",
-        "creator": "✅ Natalie M",
-        "creator_store_url": "https://www.amazon.com/shop/natalie_moss",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "Watch before you buy!!",
-        "duration_seconds": 62,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d48759d1-a949-4f13-8665-4a1e4e99435f/default.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0618ce2107a04401a897fa6f5f498711",
-        "thumbnail": "https://m.media-amazon.com/images/I/51e8eLukmVL.jpg",
-        "creator": "Yizzy",
-        "creator_store_url": "https://www.amazon.com/shop/y_lo15",
+        "title": "1 year review: Samsung 29 Cu.Ft white glass refrigerator",
+        "duration_seconds": 46,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/0ae81335-c301-4141-9678-2e4d9ad495fa/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/04182de2b4e04c80a7e39cd31e7c4397",
+        "thumbnail": "https://m.media-amazon.com/images/I/A1QcQkcC4lL.png",
+        "creator": "Jane",
+        "creator_store_url": "https://www.amazon.com/shop/janeyan",
         "creator_type": "Influencer"
       },
       {
@@ -311,23 +301,13 @@
         "creator_type": "Influencer"
       },
       {
-        "title": "1 year review: Samsung 29 Cu.Ft white glass refrigerator",
-        "duration_seconds": 46,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/0ae81335-c301-4141-9678-2e4d9ad495fa/default.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/04182de2b4e04c80a7e39cd31e7c4397",
-        "thumbnail": "https://m.media-amazon.com/images/I/A1QcQkcC4lL.png",
-        "creator": "Jane",
-        "creator_store_url": "https://www.amazon.com/shop/janeyan",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "Refrigerator with a sleek look and bonus features!",
-        "duration_seconds": 35,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/f50bdd00-0705-49b5-b5b3-6828c104f500/default.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/07e3e5033d0e49c7a719ce3fed9fc2be",
-        "thumbnail": "https://m.media-amazon.com/images/I/81UobmCcqYL.png",
-        "creator": "Jodi",
-        "creator_store_url": "https://www.amazon.com/shop/ninajo444",
+        "title": "Real mom fridge review!",
+        "duration_seconds": 280,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/279a4609-12f5-47de-9d63-c61d91feeb7d/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0e02927ac717458d8e570c828428fb43",
+        "thumbnail": "https://m.media-amazon.com/images/I/61Dz5cqXxcL.jpg",
+        "creator": "⭐️ Reviews by Megan ⭐️ @primeandparenting",
+        "creator_store_url": "https://www.amazon.com/shop/phoebe_phoenixgoldenlife",
         "creator_type": "Influencer"
       },
       {
@@ -341,26 +321,6 @@
         "creator_type": "Influencer"
       },
       {
-        "title": "Real mom fridge review!",
-        "duration_seconds": 280,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/279a4609-12f5-47de-9d63-c61d91feeb7d/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0e02927ac717458d8e570c828428fb43",
-        "thumbnail": "https://m.media-amazon.com/images/I/61Dz5cqXxcL.jpg",
-        "creator": "⭐️ Reviews by Megan ⭐️ @primeandparenting",
-        "creator_store_url": "https://www.amazon.com/shop/phoebe_phoenixgoldenlife",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "A glass fridge with a secret door",
-        "duration_seconds": 141,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/ea8c8916-ef38-4fa7-91d1-4532fdf9f9f0/default.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0a18053a2a9a4b9c8dad786df6eb56e0",
-        "thumbnail": "https://m.media-amazon.com/images/I/61dGXOEUtJL.jpg",
-        "creator": "OT Focus",
-        "creator_store_url": "https://www.amazon.com/shop/ot_focus",
-        "creator_type": "Influencer"
-      },
-      {
         "title": "Up Close And Detailed Look Before You Buy!",
         "duration_seconds": 110,
         "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/40b2c19e-bf79-48bd-94ec-27eeff9ae47c/default.vertical.jobtemplate.hls.m3u8",
@@ -371,6 +331,16 @@
         "creator_type": "Influencer"
       },
       {
+        "title": "Watch before you buy!!",
+        "duration_seconds": 62,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d48759d1-a949-4f13-8665-4a1e4e99435f/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0618ce2107a04401a897fa6f5f498711",
+        "thumbnail": "https://m.media-amazon.com/images/I/51e8eLukmVL.jpg",
+        "creator": "Yizzy",
+        "creator_store_url": "https://www.amazon.com/shop/y_lo15",
+        "creator_type": "Influencer"
+      },
+      {
         "title": "The most customizable fridge so sleek with built in pitcher",
         "duration_seconds": 207,
         "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/cb849462-4cf8-412f-9bc6-5dbab312a587/default.vertical.jobtemplate.hls.m3u8",
@@ -378,6 +348,36 @@
         "thumbnail": "https://m.media-amazon.com/images/I/71qyqXOk8-L.jpg",
         "creator": "Kelsey Poulsen",
         "creator_store_url": "https://www.amazon.com/shop/locks.by.kelsey",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "Refrigerator with a sleek look and bonus features!",
+        "duration_seconds": 35,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/f50bdd00-0705-49b5-b5b3-6828c104f500/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/07e3e5033d0e49c7a719ce3fed9fc2be",
+        "thumbnail": "https://m.media-amazon.com/images/I/81UobmCcqYL.png",
+        "creator": "Jodi",
+        "creator_store_url": "https://www.amazon.com/shop/ninajo444",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "WATCH BEFORE YOU BUY- is this fridge worth the price??",
+        "duration_seconds": 57,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/331f93be-805d-471b-8109-288c258d8327/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0b8edeabe92945f09d99a816c46576b0",
+        "thumbnail": "https://m.media-amazon.com/images/I/617Ahl7llVL.jpg",
+        "creator": "✅ Natalie M",
+        "creator_store_url": "https://www.amazon.com/shop/natalie_moss",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "A glass fridge with a secret door",
+        "duration_seconds": 141,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/ea8c8916-ef38-4fa7-91d1-4532fdf9f9f0/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0a18053a2a9a4b9c8dad786df6eb56e0",
+        "thumbnail": "https://m.media-amazon.com/images/I/61dGXOEUtJL.jpg",
+        "creator": "OT Focus",
+        "creator_store_url": "https://www.amazon.com/shop/ot_focus",
         "creator_type": "Influencer"
       }
     ],
@@ -448,7 +448,7 @@
     "customer_review_summary": "",
     "customer_review_aspects": [],
     "top_reviews": [],
-    "scrape_time": "2026-12-10 08:30"
+    "scrape_time": "2026-12-11 11:00"
   },
   "https://www.amazon.com/dp/B0DDHV3FXZ?lv=shuf&language=es&channelId=500&plpRedirect=mhFallback": {
     "search_source": "https://www.amazon.com/dp/B0DDHV3FXZ?lv=shuf&language=es&channelId=500&plpRedirect=mhFallback",
@@ -459,8 +459,8 @@
     "brand_name": "Samsung",
     "brand_page_url": "https://www.amazon.com/-/es/stores/Samsung/page/F50AFABA-4CDE-4A95-84D0-CA4C61819FEB?lp_asin=B0DDHV3FXZ&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
     "breadcrumbs": "",
-    "price": "US$2,479.00",
-    "price_value": 2479,
+    "price": "US$2,394.00",
+    "price_value": 2394,
     "currency": "USD",
     "list_price": "",
     "discount_percent": "",
@@ -509,13 +509,53 @@
     ],
     "videos": [
       {
-        "title": "Spacious, Quiet, and So Easy to Organize",
-        "duration_seconds": 105,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/a889af22-e733-4a80-97a1-1cbf4e77a1ba/default.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0a10eb83701d42d1a2d3a67c7da08f53",
-        "thumbnail": "https://m.media-amazon.com/images/I/91dgu1goC6L.jpg",
-        "creator": "✅ Jessica’s Curated Comforts & Clever Find",
-        "creator_store_url": "https://www.amazon.com/shop/jessica.thrive.mo",
+        "title": "Hidden Beverage Center To Keep Little Hands Off!",
+        "duration_seconds": 70,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/3b4ae355-979f-46c4-ae8b-c22082723ed5/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/05f4a7cc870a46a6acc99084b774002e",
+        "thumbnail": "https://m.media-amazon.com/images/I/61Q3G-B36NL.jpg",
+        "creator": "Amazon Finds With Megs",
+        "creator_store_url": "https://www.amazon.com/shop/meganmosley",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "I was so impressed by how much storage there was in this fridge",
+        "duration_seconds": 80,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/3c4a8dd4-2624-448e-800e-592de12ea7b3/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0ca0cdea513b492b9328b826b0790513",
+        "thumbnail": "https://m.media-amazon.com/images/I/713J-le8ntL.jpg",
+        "creator": "Becca Sasser",
+        "creator_store_url": "https://www.amazon.com/shop/influencer-9afda568",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "Everything I wish I knew before buying this fridge!",
+        "duration_seconds": 102,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/99debfd1-a40d-40e0-b577-e75084bb1056/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/07874ee4aa7247818d0907198b175387",
+        "thumbnail": "https://m.media-amazon.com/images/I/91AmXx33MxL.jpg",
+        "creator": "TheAmaZONE",
+        "creator_store_url": "https://www.amazon.com/shop/intotheamazone",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "Do I Regret Getting This Samsung?",
+        "duration_seconds": 107,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/7f69aae6-94d9-42d4-8678-b7de903dfc4e/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0b1c1c8bef834435a78f6bff1ed0ff28",
+        "thumbnail": "https://m.media-amazon.com/images/I/81Sffih2zNL.png",
+        "creator": "Home Deals with Damon",
+        "creator_store_url": "https://www.amazon.com/shop/homedealswithdamon",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "Real mom fridge review!",
+        "duration_seconds": 280,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/279a4609-12f5-47de-9d63-c61d91feeb7d/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0e02927ac717458d8e570c828428fb43",
+        "thumbnail": "https://m.media-amazon.com/images/I/61Dz5cqXxcL.jpg",
+        "creator": "⭐️ Reviews by Megan ⭐️ @primeandparenting",
+        "creator_store_url": "https://www.amazon.com/shop/phoebe_phoenixgoldenlife",
         "creator_type": "Influencer"
       },
       {
@@ -539,13 +579,13 @@
         "creator_type": "Influencer"
       },
       {
-        "title": "I Am Still Head Over Heels For This Fridge (A Year Later!)",
-        "duration_seconds": 75,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/41b8418b-5ad7-4dac-a6b9-cdfba06e5d01/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/08c5e92c41e94238a22870150db8ca19",
-        "thumbnail": "https://m.media-amazon.com/images/I/B14sCuYza4L.jpg",
-        "creator": "Amazon Finds With Megs",
-        "creator_store_url": "https://www.amazon.com/shop/meganmosley",
+        "title": "Watch before you buy! My favorite fridge!",
+        "duration_seconds": 90,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/cf7eda15-cf3e-44cb-afbd-711a4b66ff12/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/088370e3bbb6477cbf7c440a559f74ec",
+        "thumbnail": "https://m.media-amazon.com/images/I/91TtuCApVrL.png",
+        "creator": "Carrie Parker",
+        "creator_store_url": "https://www.amazon.com/shop/craftydisneymomma",
         "creator_type": "Influencer"
       },
       {
@@ -559,51 +599,11 @@
         "creator_type": "Influencer"
       },
       {
-        "title": "Hidden Beverage Center To Keep Little Hands Off!",
-        "duration_seconds": 70,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/3b4ae355-979f-46c4-ae8b-c22082723ed5/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/05f4a7cc870a46a6acc99084b774002e",
-        "thumbnail": "https://m.media-amazon.com/images/I/61Q3G-B36NL.jpg",
-        "creator": "Amazon Finds With Megs",
-        "creator_store_url": "https://www.amazon.com/shop/meganmosley",
-        "creator_type": "Influencer"
-      },
-      {
         "title": "The beverage station alone is worth it!",
         "duration_seconds": 161,
         "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/8f08a391-e9d7-4ba1-af3c-a7ecc0d06aa9/default.vertical.jobtemplate.hls.m3u8",
         "video_page_url": "https://www.amazon.com/vdp/0b7cd71748874172a47ae3415cf98db3",
         "thumbnail": "https://m.media-amazon.com/images/I/61jzgZJ376L.jpg",
-        "creator": "⭐️ Reviews by Megan ⭐️ @primeandparenting",
-        "creator_store_url": "https://www.amazon.com/shop/phoebe_phoenixgoldenlife",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "1 year later honest update on this Samsung bespoke refrigerator",
-        "duration_seconds": 97,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/64ed68ea-79bf-495b-a2e0-2ffdbabe9f8a/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/01caa3913d4442f1b398e9f1a7ed7fe4",
-        "thumbnail": "https://m.media-amazon.com/images/I/91ZflkL6uDL.jpg",
-        "creator": "Reviews by Allie",
-        "creator_store_url": "https://www.amazon.com/shop/qnwithty",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "Smart Fridge with Flex Zones and Two types of Ice",
-        "duration_seconds": 61,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/e0d1e47a-a200-490f-ba0c-c3340f741bb9/default.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0b7c7db7f44b405eb63a29d61ee21209",
-        "thumbnail": "https://m.media-amazon.com/images/I/A1MiNM+aDYL.png",
-        "creator": "Rachel",
-        "creator_store_url": "https://www.amazon.com/shop/bittyrach",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "Real mom fridge review!",
-        "duration_seconds": 280,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/279a4609-12f5-47de-9d63-c61d91feeb7d/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0e02927ac717458d8e570c828428fb43",
-        "thumbnail": "https://m.media-amazon.com/images/I/61Dz5cqXxcL.jpg",
         "creator": "⭐️ Reviews by Megan ⭐️ @primeandparenting",
         "creator_store_url": "https://www.amazon.com/shop/phoebe_phoenixgoldenlife",
         "creator_type": "Influencer"
@@ -673,6 +673,6 @@
     "customer_review_summary": "",
     "customer_review_aspects": [],
     "top_reviews": [],
-    "scrape_time": "2026-12-10 08:30"
+    "scrape_time": "2026-12-11 10:59"
   }
 }
