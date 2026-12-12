@@ -11,8 +11,8 @@
     "price": "$1,997.59",
     "price_value": 1997.59,
     "currency": "USD",
-    "list_price": "$2,234.63",
-    "discount_percent": "-11%",
+    "list_price": "$3,399.00",
+    "discount_percent": "-41%",
     "unit_price": "",
     "subscribe_save_price": "",
     "coupon": "",
@@ -35,7 +35,7 @@
     ],
     "variants": [],
     "availability": "Only 20 left in stock - order soon.",
-    "delivery_date": "December 14 - 15",
+    "delivery_date": "December 15 - 16",
     "fastest_delivery_date": "",
     "ships_from": "AAA_Appliance",
     "seller_name": "AAA_Appliance",
@@ -60,73 +60,13 @@
     ],
     "videos": [
       {
-        "title": "Beverage center feature is amazing",
-        "duration_seconds": 98,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/8103a641-8c38-4921-9525-1683deb3f0f0/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0e0f4acbad6f42ce9f37ded041cd67e6",
-        "thumbnail": "https://m.media-amazon.com/images/I/71Pv9wnPXNL.jpg",
-        "creator": "Kasey Petersen",
-        "creator_store_url": "https://www.amazon.com/shop/mama-kasey",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "Best Refrigerator Obsessed",
-        "duration_seconds": 128,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/26bcdcd7-fa4e-40df-bab5-62604f8ff99e/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0f73e1cf8cfd404c94a43a2f82dcf166",
-        "thumbnail": "https://m.media-amazon.com/images/I/61o7QwbrgFL.jpg",
-        "creator": "Love Yoga Life - Megan",
-        "creator_store_url": "https://www.amazon.com/shop/loveyogalife8",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "The best fridge!",
-        "duration_seconds": 119,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/ad650ad4-e153-4b8f-acd4-b701489a26a4/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0d6789c899884eb99727d9ce0e10e188",
-        "thumbnail": "https://m.media-amazon.com/images/I/61cefEeqL2L.jpg",
-        "creator": "B Family",
-        "creator_store_url": "https://www.amazon.com/shop/maragonvb6",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "Great feature review of Samsung refrigerator",
-        "duration_seconds": 105,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/cfe0cad9-7073-4339-a441-d3a731d3d0da/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0c204fe87a644384b611cec01747c442",
-        "thumbnail": "https://m.media-amazon.com/images/I/91L7B4qvuJL.jpg",
-        "creator": "✅ Andies Family Reviews",
-        "creator_store_url": "https://www.amazon.com/shop/kookiesadventures",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "Beautiful, spacious, and functional refrigerator!",
-        "duration_seconds": 55,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/94d25557-bb4f-4d27-9a5f-9492f3fdd276/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/05ac7c62296240f7ad685209ebe71f0b",
-        "thumbnail": "https://m.media-amazon.com/images/I/713h-La-1eL.png",
-        "creator": "Brittany Yeargan",
-        "creator_store_url": "https://www.amazon.com/shop/thelittlehouse_airbnb",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "Chill out with this sleek fridge!",
-        "duration_seconds": 145,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/f4ab405c-f847-43bb-b350-fe7390c3b454/default.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0ff64a59d2594407a673e9af3421d87d",
-        "thumbnail": "https://m.media-amazon.com/images/I/A1KPYfuf2YL.jpg",
-        "creator": "Kathy Hurtado",
-        "creator_store_url": "https://www.amazon.com/shop/mamakat750",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "Amazing Bespoke Freezer Drawer!",
-        "duration_seconds": 42,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/07ca716e-dbc8-4228-9eb9-a50938a75c78/default.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0885801237914707aec8a54b333122cd",
-        "thumbnail": "https://m.media-amazon.com/images/I/41DwqKiv2oL.jpg",
-        "creator": "Digital Finds",
-        "creator_store_url": "https://www.amazon.com/shop/jd-3d",
+        "title": "Honest Reveiw for Refrigerator- 2 Types of Ice, 4 Doors, ect",
+        "duration_seconds": 136,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/fcfaa4cc-3143-4a0a-8b36-3c5531467988/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0c12e5324eeb4fdc906b77733c1329ee",
+        "thumbnail": "https://m.media-amazon.com/images/I/B1OxIVXqU2L.png",
+        "creator": "Starr Lorain Store",
+        "creator_store_url": "https://www.amazon.com/shop/influencer-f67add48",
         "creator_type": "Influencer"
       },
       {
@@ -140,23 +80,83 @@
         "creator_type": "Influencer"
       },
       {
-        "title": "Samsung 29 Cu. Ft. Bespoke Fridge | REAL Kitchen Tour and Features",
-        "duration_seconds": 317,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/91f6c187-e548-44f4-847f-fe112003e989/default.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/03c785f1b7d94db7a9ae7db8df6e34b0",
-        "thumbnail": "https://m.media-amazon.com/images/I/71FMirHG79L.jpg",
-        "creator": "christa's lifestyle finds",
-        "creator_store_url": "https://www.amazon.com/shop/christaugc1",
+        "title": "Beverage center feature is amazing",
+        "duration_seconds": 98,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/8103a641-8c38-4921-9525-1683deb3f0f0/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0e0f4acbad6f42ce9f37ded041cd67e6",
+        "thumbnail": "https://m.media-amazon.com/images/I/71Pv9wnPXNL.jpg",
+        "creator": "Kasey Petersen",
+        "creator_store_url": "https://www.amazon.com/shop/mama-kasey",
         "creator_type": "Influencer"
       },
       {
-        "title": "I love my Samsung bespoke refrigerator",
-        "duration_seconds": 109,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/885b85eb-f80e-4513-9b4c-125ac786d63e/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/08a947fd6eb742d1804f2c61f9b32173",
-        "thumbnail": "https://m.media-amazon.com/images/I/81-EPe1xzFL.jpg",
-        "creator": "Ashley Campbell",
-        "creator_store_url": "https://www.amazon.com/shop/ashleycampbell",
+        "title": "How to put the handles on a Samsung French door refrigerator",
+        "duration_seconds": 131,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/7ce84264-301a-4d6f-973a-95adc6e3395f/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0ecd9619b9674606b7f11d50df3080f3",
+        "thumbnail": "https://m.media-amazon.com/images/I/519VrC+m9QL.jpg",
+        "creator": "tom leeman",
+        "creator_store_url": "https://www.amazon.com/shop/delraybeachkiteboarding",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "Samsung Bespoke Fridge Tour",
+        "duration_seconds": 36,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/35ac056a-1c05-48ed-97fd-41975a6d170a/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0db10e127efe421a8948e2dfa20b1c84",
+        "thumbnail": "https://m.media-amazon.com/images/I/51Js+tzaYbL.jpg",
+        "creator": "Digital Finds",
+        "creator_store_url": "https://www.amazon.com/shop/jd-3d",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "Samsung Bespoke Refrigerator Beverage Center and Ice Bites!",
+        "duration_seconds": 193,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/69d723f1-ce0d-4cc2-961f-7d23555f8673/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0564224ca8854fe0838927ed036a3664",
+        "thumbnail": "https://m.media-amazon.com/images/I/A1zWPFKHPEL.jpg",
+        "creator": "Matt's Shop",
+        "creator_store_url": "https://www.amazon.com/shop/influencer-61212e53",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "Looking for an UPDATED large fridge? This one is amazing!!",
+        "duration_seconds": 155,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/5e42551b-638a-4119-8d1c-f8d7ac6c6a68/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/005410f2ebbe4f7fb27b42acc17c161e",
+        "thumbnail": "https://m.media-amazon.com/images/I/51FnmIMTxHL.jpg",
+        "creator": "Amy",
+        "creator_store_url": "https://www.amazon.com/shop/amyweghorst",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "Why we continue to purchase Samsung refrigerators for new builds!",
+        "duration_seconds": 59,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/71975e21-a3c5-4f9f-bf20-7b4089853bcf/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/026031fadf344ed998d7a0b6064a4d20",
+        "thumbnail": "https://m.media-amazon.com/images/I/51UevO8i8HL.jpg",
+        "creator": "Enjoying Life With Amy",
+        "creator_store_url": "https://www.amazon.com/shop/enjoyinglifewithamy",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "We love this fridge!!!!",
+        "duration_seconds": 58,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/07dfebe3-6132-40f8-a906-ea27702f698c/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/078fd965b80a47438614e2726191efc7",
+        "thumbnail": "https://m.media-amazon.com/images/I/B1hdaDutHhL.png",
+        "creator": "Sara Keegan",
+        "creator_store_url": "https://www.amazon.com/shop/skeegan2020",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "TOUR of my favorite fridge features... good and bad!",
+        "duration_seconds": 196,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/0d3e3910-6dca-4dd0-acb8-f2629f2f40fe/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/037b81e8ba294c249782db85d35bc89d",
+        "thumbnail": "https://m.media-amazon.com/images/I/91Jr6uakvAL.png",
+        "creator": "Pams Product Reviews",
+        "creator_store_url": "https://www.amazon.com/shop/adventuremamaco",
         "creator_type": "Influencer"
       }
     ],
@@ -187,7 +187,7 @@
       "Item Dimensions D x W x H": "34.25\"D x 35.75\"W x 70\"H",
       "Capacity": "29 cubic feet",
       "Freezer Capacity": "9 cubic feet",
-      "Item Weight": "348.3 pounds",
+      "Item Weight": "348 pounds",
       "Annual Energy Consumption": "685 kilowatt hours per year",
       "Refrigerator Net Capacity": "16.8 cubic feet",
       "Size": "29 Cu Ft",
@@ -230,7 +230,7 @@
     "customer_review_summary": "",
     "customer_review_aspects": [],
     "top_reviews": [],
-    "scrape_time": "2026-12-11 10:59"
+    "scrape_time": "2026-12-12 10:59"
   },
   "https://www.amazon.com/dp/B0BDKG5H98?lv=shuf&channelId=500&plpRedirect=mhFallback": {
     "search_source": "https://www.amazon.com/dp/B0BDKG5H98?lv=shuf&channelId=500&plpRedirect=mhFallback",
@@ -281,13 +281,13 @@
     ],
     "videos": [
       {
-        "title": "1 year review: Samsung 29 Cu.Ft white glass refrigerator",
-        "duration_seconds": 46,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/0ae81335-c301-4141-9678-2e4d9ad495fa/default.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/04182de2b4e04c80a7e39cd31e7c4397",
-        "thumbnail": "https://m.media-amazon.com/images/I/A1QcQkcC4lL.png",
-        "creator": "Jane",
-        "creator_store_url": "https://www.amazon.com/shop/janeyan",
+        "title": "The most customizable fridge so sleek with built in pitcher",
+        "duration_seconds": 207,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/cb849462-4cf8-412f-9bc6-5dbab312a587/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0c8413ba887f4173bdcd7555275cd5c2",
+        "thumbnail": "https://m.media-amazon.com/images/I/71qyqXOk8-L.jpg",
+        "creator": "Kelsey Poulsen",
+        "creator_store_url": "https://www.amazon.com/shop/locks.by.kelsey",
         "creator_type": "Influencer"
       },
       {
@@ -301,26 +301,6 @@
         "creator_type": "Influencer"
       },
       {
-        "title": "Real mom fridge review!",
-        "duration_seconds": 280,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/279a4609-12f5-47de-9d63-c61d91feeb7d/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0e02927ac717458d8e570c828428fb43",
-        "thumbnail": "https://m.media-amazon.com/images/I/61Dz5cqXxcL.jpg",
-        "creator": "⭐️ Reviews by Megan ⭐️ @primeandparenting",
-        "creator_store_url": "https://www.amazon.com/shop/phoebe_phoenixgoldenlife",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "Fridge of my dreams",
-        "duration_seconds": 56,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/125ffcf1-9122-4609-a16f-6c8d8c90c65b/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/09d1a88b091547f9b0b7fdac676b7566",
-        "thumbnail": "https://m.media-amazon.com/images/I/51fivNlWMnL.jpg",
-        "creator": "Mishel",
-        "creator_store_url": "https://www.amazon.com/shop/influencer-5e515bc1",
-        "creator_type": "Influencer"
-      },
-      {
         "title": "Up Close And Detailed Look Before You Buy!",
         "duration_seconds": 110,
         "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/40b2c19e-bf79-48bd-94ec-27eeff9ae47c/default.vertical.jobtemplate.hls.m3u8",
@@ -328,36 +308,6 @@
         "thumbnail": "https://m.media-amazon.com/images/I/81i2wJI5klL.png",
         "creator": "Kate Mercker",
         "creator_store_url": "https://www.amazon.com/shop/mustsformama",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "Watch before you buy!!",
-        "duration_seconds": 62,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d48759d1-a949-4f13-8665-4a1e4e99435f/default.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0618ce2107a04401a897fa6f5f498711",
-        "thumbnail": "https://m.media-amazon.com/images/I/51e8eLukmVL.jpg",
-        "creator": "Yizzy",
-        "creator_store_url": "https://www.amazon.com/shop/y_lo15",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "The most customizable fridge so sleek with built in pitcher",
-        "duration_seconds": 207,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/cb849462-4cf8-412f-9bc6-5dbab312a587/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0c8413ba887f4173bdcd7555275cd5c2",
-        "thumbnail": "https://m.media-amazon.com/images/I/71qyqXOk8-L.jpg",
-        "creator": "Kelsey Poulsen",
-        "creator_store_url": "https://www.amazon.com/shop/locks.by.kelsey",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "Refrigerator with a sleek look and bonus features!",
-        "duration_seconds": 35,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/f50bdd00-0705-49b5-b5b3-6828c104f500/default.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/07e3e5033d0e49c7a719ce3fed9fc2be",
-        "thumbnail": "https://m.media-amazon.com/images/I/81UobmCcqYL.png",
-        "creator": "Jodi",
-        "creator_store_url": "https://www.amazon.com/shop/ninajo444",
         "creator_type": "Influencer"
       },
       {
@@ -371,6 +321,26 @@
         "creator_type": "Influencer"
       },
       {
+        "title": "Real mom fridge review!",
+        "duration_seconds": 280,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/279a4609-12f5-47de-9d63-c61d91feeb7d/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0e02927ac717458d8e570c828428fb43",
+        "thumbnail": "https://m.media-amazon.com/images/I/61Dz5cqXxcL.jpg",
+        "creator": "⭐️ Reviews by Megan ⭐️ @primeandparenting",
+        "creator_store_url": "https://www.amazon.com/shop/phoebe_phoenixgoldenlife",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "Watch before you buy!!",
+        "duration_seconds": 62,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d48759d1-a949-4f13-8665-4a1e4e99435f/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0618ce2107a04401a897fa6f5f498711",
+        "thumbnail": "https://m.media-amazon.com/images/I/51e8eLukmVL.jpg",
+        "creator": "Yizzy",
+        "creator_store_url": "https://www.amazon.com/shop/y_lo15",
+        "creator_type": "Influencer"
+      },
+      {
         "title": "A glass fridge with a secret door",
         "duration_seconds": 141,
         "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/ea8c8916-ef38-4fa7-91d1-4532fdf9f9f0/default.jobtemplate.hls.m3u8",
@@ -378,6 +348,36 @@
         "thumbnail": "https://m.media-amazon.com/images/I/61dGXOEUtJL.jpg",
         "creator": "OT Focus",
         "creator_store_url": "https://www.amazon.com/shop/ot_focus",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "1 year review: Samsung 29 Cu.Ft white glass refrigerator",
+        "duration_seconds": 46,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/0ae81335-c301-4141-9678-2e4d9ad495fa/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/04182de2b4e04c80a7e39cd31e7c4397",
+        "thumbnail": "https://m.media-amazon.com/images/I/A1QcQkcC4lL.png",
+        "creator": "Jane",
+        "creator_store_url": "https://www.amazon.com/shop/janeyan",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "Refrigerator with a sleek look and bonus features!",
+        "duration_seconds": 35,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/f50bdd00-0705-49b5-b5b3-6828c104f500/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/07e3e5033d0e49c7a719ce3fed9fc2be",
+        "thumbnail": "https://m.media-amazon.com/images/I/81UobmCcqYL.png",
+        "creator": "Jodi",
+        "creator_store_url": "https://www.amazon.com/shop/ninajo444",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "Fridge of my dreams",
+        "duration_seconds": 56,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/125ffcf1-9122-4609-a16f-6c8d8c90c65b/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/09d1a88b091547f9b0b7fdac676b7566",
+        "thumbnail": "https://m.media-amazon.com/images/I/51fivNlWMnL.jpg",
+        "creator": "Mishel",
+        "creator_store_url": "https://www.amazon.com/shop/influencer-5e515bc1",
         "creator_type": "Influencer"
       }
     ],
@@ -415,7 +415,7 @@
       "Item Dimensions D x W x H": "28.75\"D x 35.75\"W x 70\"H",
       "Capacity": "23 cubic feet",
       "Freezer Capacity": "6.8 cubic feet",
-      "Item Weight": "341.7 pounds",
+      "Item Weight": "342 pounds",
       "Annual Energy Consumption": "623 kilowatt hours per year",
       "Refrigerator Net Capacity": "13.6 cubic feet",
       "Size": "23 Cu Ft",
@@ -448,14 +448,14 @@
     "customer_review_summary": "",
     "customer_review_aspects": [],
     "top_reviews": [],
-    "scrape_time": "2026-12-11 11:00"
+    "scrape_time": "2026-12-12 10:59"
   },
   "https://www.amazon.com/dp/B0DDHV3FXZ?lv=shuf&language=es&channelId=500&plpRedirect=mhFallback": {
     "search_source": "https://www.amazon.com/dp/B0DDHV3FXZ?lv=shuf&language=es&channelId=500&plpRedirect=mhFallback",
     "asin": "B0DDHV3FXZ",
     "parent_asin": "B0DDHV3FXZ",
     "product_url": "https://www.amazon.com/dp/B0DDHV3FXZ",
-    "title": "Samsung RF23BB8600QLAA - Refrigerador de puerta francesa de 4 puertas con centro de bebidas, acero inoxidable, 23 pies cúbicos",
+    "title": "Samsung 23 Cu. Ft. Bespoke Counter Depth 4-Door French Door Refrigerator with Beverage Center, Stainless Steel, RF23BB8600QLAA",
     "brand_name": "Samsung",
     "brand_page_url": "https://www.amazon.com/-/es/stores/Samsung/page/F50AFABA-4CDE-4A95-84D0-CA4C61819FEB?lp_asin=B0DDHV3FXZ&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
     "breadcrumbs": "",
@@ -486,7 +486,7 @@
     ],
     "variants": [],
     "availability": "Disponible",
-    "delivery_date": "entre el 21 - 24 de diciembre",
+    "delivery_date": "entre el 22 - 28 de diciembre",
     "fastest_delivery_date": "",
     "ships_from": "The Enterprise Group",
     "seller_name": "The Enterprise Group",
@@ -509,16 +509,6 @@
     ],
     "videos": [
       {
-        "title": "Hidden Beverage Center To Keep Little Hands Off!",
-        "duration_seconds": 70,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/3b4ae355-979f-46c4-ae8b-c22082723ed5/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/05f4a7cc870a46a6acc99084b774002e",
-        "thumbnail": "https://m.media-amazon.com/images/I/61Q3G-B36NL.jpg",
-        "creator": "Amazon Finds With Megs",
-        "creator_store_url": "https://www.amazon.com/shop/meganmosley",
-        "creator_type": "Influencer"
-      },
-      {
         "title": "I was so impressed by how much storage there was in this fridge",
         "duration_seconds": 80,
         "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/3c4a8dd4-2624-448e-800e-592de12ea7b3/default.vertical.jobtemplate.hls.m3u8",
@@ -526,66 +516,6 @@
         "thumbnail": "https://m.media-amazon.com/images/I/713J-le8ntL.jpg",
         "creator": "Becca Sasser",
         "creator_store_url": "https://www.amazon.com/shop/influencer-9afda568",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "Everything I wish I knew before buying this fridge!",
-        "duration_seconds": 102,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/99debfd1-a40d-40e0-b577-e75084bb1056/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/07874ee4aa7247818d0907198b175387",
-        "thumbnail": "https://m.media-amazon.com/images/I/91AmXx33MxL.jpg",
-        "creator": "TheAmaZONE",
-        "creator_store_url": "https://www.amazon.com/shop/intotheamazone",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "Do I Regret Getting This Samsung?",
-        "duration_seconds": 107,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/7f69aae6-94d9-42d4-8678-b7de903dfc4e/default.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0b1c1c8bef834435a78f6bff1ed0ff28",
-        "thumbnail": "https://m.media-amazon.com/images/I/81Sffih2zNL.png",
-        "creator": "Home Deals with Damon",
-        "creator_store_url": "https://www.amazon.com/shop/homedealswithdamon",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "Real mom fridge review!",
-        "duration_seconds": 280,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/279a4609-12f5-47de-9d63-c61d91feeb7d/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0e02927ac717458d8e570c828428fb43",
-        "thumbnail": "https://m.media-amazon.com/images/I/61Dz5cqXxcL.jpg",
-        "creator": "⭐️ Reviews by Megan ⭐️ @primeandparenting",
-        "creator_store_url": "https://www.amazon.com/shop/phoebe_phoenixgoldenlife",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "REVIEW - SAMSUNG 23 cf Counter Depth 4-Door Refrigerator",
-        "duration_seconds": 91,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/70bb12eb-d271-483b-a9c6-6b2a6de25dd7/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/04c98781126b4b6c99be8b66c4b16c65",
-        "thumbnail": "https://m.media-amazon.com/images/I/81QfIldn8iL.jpg",
-        "creator": "Taresa Curtis",
-        "creator_store_url": "https://www.amazon.com/shop/taresa.curtis",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "I love my Samsung bespoke refrigerator",
-        "duration_seconds": 109,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/885b85eb-f80e-4513-9b4c-125ac786d63e/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/08a947fd6eb742d1804f2c61f9b32173",
-        "thumbnail": "https://m.media-amazon.com/images/I/81-EPe1xzFL.jpg",
-        "creator": "Ashley Campbell",
-        "creator_store_url": "https://www.amazon.com/shop/ashleycampbell",
-        "creator_type": "Influencer"
-      },
-      {
-        "title": "Watch before you buy! My favorite fridge!",
-        "duration_seconds": 90,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/cf7eda15-cf3e-44cb-afbd-711a4b66ff12/default.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/088370e3bbb6477cbf7c440a559f74ec",
-        "thumbnail": "https://m.media-amazon.com/images/I/91TtuCApVrL.png",
-        "creator": "Carrie Parker",
-        "creator_store_url": "https://www.amazon.com/shop/craftydisneymomma",
         "creator_type": "Influencer"
       },
       {
@@ -599,6 +529,66 @@
         "creator_type": "Influencer"
       },
       {
+        "title": "1 year later honest update on this Samsung bespoke refrigerator",
+        "duration_seconds": 97,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/64ed68ea-79bf-495b-a2e0-2ffdbabe9f8a/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/01caa3913d4442f1b398e9f1a7ed7fe4",
+        "thumbnail": "https://m.media-amazon.com/images/I/91ZflkL6uDL.jpg",
+        "creator": "Reviews by Allie",
+        "creator_store_url": "https://www.amazon.com/shop/qnwithty",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "Smart Fridge with Flex Zones and Two types of Ice",
+        "duration_seconds": 61,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/e0d1e47a-a200-490f-ba0c-c3340f741bb9/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0b7c7db7f44b405eb63a29d61ee21209",
+        "thumbnail": "https://m.media-amazon.com/images/I/A1MiNM+aDYL.png",
+        "creator": "Rachel",
+        "creator_store_url": "https://www.amazon.com/shop/bittyrach",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "REVIEW - SAMSUNG 23 cf Counter Depth 4-Door Refrigerator",
+        "duration_seconds": 91,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/70bb12eb-d271-483b-a9c6-6b2a6de25dd7/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/04c98781126b4b6c99be8b66c4b16c65",
+        "thumbnail": "https://m.media-amazon.com/images/I/81QfIldn8iL.jpg",
+        "creator": "Taresa Curtis",
+        "creator_store_url": "https://www.amazon.com/shop/taresa.curtis",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "Hidden Beverage Center To Keep Little Hands Off!",
+        "duration_seconds": 70,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/3b4ae355-979f-46c4-ae8b-c22082723ed5/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/05f4a7cc870a46a6acc99084b774002e",
+        "thumbnail": "https://m.media-amazon.com/images/I/61Q3G-B36NL.jpg",
+        "creator": "Amazon Finds With Megs",
+        "creator_store_url": "https://www.amazon.com/shop/meganmosley",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "Watch Before You Buy This Refrigerator!!",
+        "duration_seconds": 52,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/8e05e4a8-b1b7-4707-893b-e1a6e50ea129/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0d8e1dcaa998431eb6b1bf8c4eac7c9f",
+        "thumbnail": "https://m.media-amazon.com/images/I/91UvLYMWlCL.jpg",
+        "creator": "Alena Torno",
+        "creator_store_url": "https://www.amazon.com/shop/aleenaat_",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "Do I Regret Getting This Samsung?",
+        "duration_seconds": 107,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/7f69aae6-94d9-42d4-8678-b7de903dfc4e/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0b1c1c8bef834435a78f6bff1ed0ff28",
+        "thumbnail": "https://m.media-amazon.com/images/I/81Sffih2zNL.png",
+        "creator": "Home Deals with Damon",
+        "creator_store_url": "https://www.amazon.com/shop/homedealswithdamon",
+        "creator_type": "Influencer"
+      },
+      {
         "title": "The beverage station alone is worth it!",
         "duration_seconds": 161,
         "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/8f08a391-e9d7-4ba1-af3c-a7ecc0d06aa9/default.vertical.jobtemplate.hls.m3u8",
@@ -607,65 +597,74 @@
         "creator": "⭐️ Reviews by Megan ⭐️ @primeandparenting",
         "creator_store_url": "https://www.amazon.com/shop/phoebe_phoenixgoldenlife",
         "creator_type": "Influencer"
+      },
+      {
+        "title": "Spacious, Quiet, and So Easy to Organize",
+        "duration_seconds": 105,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/a889af22-e733-4a80-97a1-1cbf4e77a1ba/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0a10eb83701d42d1a2d3a67c7da08f53",
+        "thumbnail": "https://m.media-amazon.com/images/I/91dgu1goC6L.jpg",
+        "creator": "✅ Jessica’s Curated Comforts & Clever Find",
+        "creator_store_url": "https://www.amazon.com/shop/jessica.thrive.mo",
+        "creator_type": "Influencer"
       }
     ],
     "gallery_video_count": 0,
-    "about_item": "CENTRO DE BEBIDA: Acceso rápido a agua refrescantemente fresca y filtrada de dos maneras. Elija entre un dispensador interno o una jarra incorporada que se recarga automáticamente, con la opción de infundir un sabor.   Máquina de hielo doble con picaduras de hielo: disfruta de tu bebida favorita con tu elección de hielo. Selecciona entre cubitos de hielo o Ice Bites que enfrían tu bebida más rápido.   Cajón FLEXZONE: El cajón FlexZone se puede personalizar con 5 ajustes de temperatura diferentes. Desde refrigerador de puerta francesa hasta congelación suave, este cajón central puede almacenar todo, desde frutas y verduras hasta tus carnes y mariscos favoritos.   DISEÑO MODERNO: El diseño de puerta de panel plano con manijas empotradas fáciles de abrir se mezcla con sus gabinetes para darle un aspecto moderno integrado.   CONECTIVIDAD WiFi: la conectividad Wi-Fi en tu refrigerador no es solo agradable. Es esencial para la seguridad y la conservación de la energía. Recibirá notificaciones inmediatas si la temperatura baja debido a un corte de energía o si accidentalmente deja la puerta abierta.",
+    "about_item": "La tecnología Twin Cooling Plus tiene controles de temperatura independientes para el refrigerador y el congelador para mantener los alimentos frescos por más tiempo.   Profundidad de mostrador: Con 23 pies cúbicos. pies cúbicos de capacidad y diseño de profundidad de mostrador, este refrigerador maximiza el espacio de almacenamiento mientras se integra perfectamente en su cocina.   Conectividad inteligente: controle y supervise su refrigerador de forma remota con la aplicación SmartThings en su teléfono inteligente compatible.   Centro de bebidas: Mantenga sus bebidas favoritas frías y de fácil acceso con el centro de bebidas incorporado.   Refrigeración avanzada: Disfruta de un enfriamiento constante en toda la nevera con Triple Cooling y un sistema Twin Cooling Plus.",
     "product_information": {
-      "Configuración": "Puerta francesa",
-      "Características especiales": "Congelador separado, Control por aplicación, Dispensador de agua, Eficiencia energética, Profundidad del contador",
+      "Configuración": "French Door",
+      "Características especiales": "App Control, Counter Depth, Energy Efficient, Separate Freezer, Water Dispenser",
       "Número de puertas": "4",
-      "Tipo de sistema de descongelación": "Automático",
+      "Tipo de sistema de descongelación": "Automatic",
       "Voltaje": "115 voltios",
-      "Tipo de estante": "Estantes",
-      "Factor de forma": "Puerta francesa",
+      "Tipo de estante": "Shelves",
+      "Factor de forma": "French Door",
       "Dispensador de Agua Tipo Dispensado": "Fría",
-      "Método Enfriamiento": "Compresor",
+      "Método Enfriamiento": "Compressor",
       "Número de estantes": "4",
       "Enchufe": "Tipo B - 3 clavijas (norteamericano)",
       "Orientación de la puerta": "Reversible",
       "Recuento de estantes de la puerta": "6",
-      "Tipo de bloqueo": "Electrónico",
+      "Tipo de bloqueo": "Electronic",
       "Marca": "Samsung",
       "Nombre Modelo": "RF23BB8600QLAA",
       "Número de modelo": "RF23BB8600QLAA",
       "Número de artículos": "1",
       "Número de paquetes": "1",
       "UPC": "887276624211",
-      "Componentes incluidos": "Filtro de agua",
-      "Nombre Tipo Artículo": "Refrigerador inteligente de puerta francesa",
+      "Componentes incluidos": "Water Filter",
+      "Nombre Tipo Artículo": "French Door Smart Refrigerator",
       "Fabricante": "Samsung",
       "Número de pieza del fabricante": "RF23BB8600QLAA",
-      "Descripción de la garantía": "Cinco (5) años de piezas y mano de obra en sistema de refrigeración sellado solamente, Piezas y mano de obra del fabricante de 1 año",
+      "Descripción de la garantía": "1 Year Manufacturer Parts and Labor, Five (5) years Parts and Labor on sealed Refrigeration system only",
       "ASIN": "B0DDHV3FXZ",
       "Opinión media de los clientes": "2.2 2.2 de 5 estrellas (4) 2.2 de 5 estrellas",
       "Dimensiones del artículo (profundidad x ancho x alto)": "28.75\"prof. x 35.75\"an. x 70\"al. pulgadas",
       "Capacidad": "23 pies cúbicos",
       "Capacidad del congelador": "6.8 pies cúbicos",
-      "Peso del producto": "330.6 libras",
       "Consumo Energético Anual": "621 kilovatio-hora por año",
       "Capacidad neta del refrigerador": "23 pies cúbicos",
       "Tamaño": "23 Cu Ft",
       "Profundidad máxima con la puerta abierta": "43 pulgadas",
       "Capacidad para alimentos frescos": "13.5 pies cúbicos",
-      "Tipo de instalación": "Independiente",
+      "Tipo de instalación": "Freestanding",
       "Cumple con la especificación": "CSA, Energy Star",
-      "Valoración de la BEE": "4.6 Estrella",
-      "Acabado": "acero inoxidable",
-      "Tipo de material de la puerta": "acero inoxidable",
+      "Valoración de la BEE": "4.6 Star",
+      "Acabado": "Stainless Steel",
+      "Tipo de material de la puerta": "Stainless Steel",
       "Color": "Acero inoxidable",
-      "Patrón": "Sólido",
+      "Patrón": "Solid",
       "Dimensiones del producto": "28.75\"prof. x 35.75\"an. x 70\"al. pulgadas",
-      "Característica especial": "Congelador separado, Control por aplicación, Dispensador de agua, Eficiencia energética, Profundidad del contador Ver más",
-      "Sistema de descongelación": "Automático"
+      "Característica especial": "App Control, Counter Depth, Energy Efficient, Separate Freezer, Water Dispenser",
+      "Sistema de descongelación": "Automatic"
     },
     "model_number": "RF23BB8600QLAA",
     "manufacturer": "Samsung",
     "whats_in_the_box": [
-      "Filtro de agua"
+      "Water Filter"
     ],
     "important_information": {},
-    "product_description": "El refrigerador de puerta francesa de 4 puertas con profundidad de mostrador es una revolución en comodidad y diseño, el centro de bebidas oculto cuenta con un dispensador de agua y una jarra de agua de llenado automático. Además de una máquina de hielo doble con cubitos de hielo y picaduras de hielo.",
+    "product_description": "Refrigerador de puerta francesa de 4 puertas con profundidad de mostrador con paneles de puerta personalizables y cambiables disponibles en una variedad de colores y acabados. Una revolución en comodidad y diseño, el centro de bebidas oculto cuenta con un dispensador de agua y una jarra de agua AutoFill. Además de una máquina de hielo doble con cubitos de hielo y picaduras de hielo.",
     "manufacturer_description": "Diseño moderno para cualquier cocina\nUn elegante diseño de 4 puertas que combina estilo con comodidad diaria.\nAmplio almacenamiento interior\nDiseñado para una organización flexible y frescura duradera.\nComodidad de almacenamiento de hielo dual\nDos cubos de hielo dedicados para un montón de cubos cuando los necesites.",
     "has_a_plus_content": true,
     "a_plus_content_type": "Basic",
@@ -673,6 +672,6 @@
     "customer_review_summary": "",
     "customer_review_aspects": [],
     "top_reviews": [],
-    "scrape_time": "2026-12-11 10:59"
+    "scrape_time": "2026-12-12 10:59"
   }
 }
