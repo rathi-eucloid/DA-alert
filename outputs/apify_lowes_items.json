@@ -21,7 +21,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.6,
-    "reviewCount": 6148,
+    "reviewCount": 6152,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -34,17 +34,17 @@
       {
         "method": "Pickup",
         "available": true,
-        "quantity": 273,
+        "quantity": 271,
         "onHandQuantity": 0,
-        "leadTimeDays": 5,
+        "leadTimeDays": 9,
         "storeNumber": "3461"
       },
       {
         "method": "Delivery",
         "available": true,
-        "quantity": 375,
+        "quantity": 373,
         "onHandQuantity": 0,
-        "leadTimeDays": 2,
+        "leadTimeDays": 1,
         "storeNumber": "3461"
       },
       {
@@ -61,7 +61,7 @@
     "availableForDelivery": true,
     "pickupStoreNumber": "3461",
     "pickupQuantity": 0,
-    "deliveryLeadTimeDays": 2,
+    "deliveryLeadTimeDays": 1,
     "storeNumber": "0595",
     "inStock": true,
     "imageUrl": "https://mobileimages.lowes.com/productimages/69408e7f-eccb-4150-a013-b40beca7de4d/65137841.jpg",
@@ -562,7 +562,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 1,
-    "scrapedAt": "2026-12-27T01:10:42.268Z",
+    "scrapedAt": "2026-12-27T16:48:18.254Z",
     "weight": 385.809,
     "dimensions": {
       "depth": {
@@ -692,7 +692,7 @@
         "available": true,
         "quantity": 25,
         "onHandQuantity": 0,
-        "leadTimeDays": 24,
+        "leadTimeDays": 23,
         "storeNumber": "149"
       },
       {
@@ -700,7 +700,7 @@
         "available": true,
         "quantity": 25,
         "onHandQuantity": 0,
-        "leadTimeDays": 16,
+        "leadTimeDays": 15,
         "storeNumber": "149"
       },
       {
@@ -717,7 +717,7 @@
     "availableForDelivery": true,
     "pickupStoreNumber": "149",
     "pickupQuantity": 0,
-    "deliveryLeadTimeDays": 16,
+    "deliveryLeadTimeDays": 15,
     "storeNumber": "0595",
     "inStock": true,
     "imageUrl": "https://mobileimages.lowes.com/productimages/2c0e5a2d-f0c9-4aa4-9da0-0ad554b04ec6/95295551.jpeg",
@@ -1205,7 +1205,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 2,
-    "scrapedAt": "2026-12-27T01:10:42.464Z",
+    "scrapedAt": "2026-12-27T16:48:19.594Z",
     "weight": 377,
     "dimensions": {
       "depth": {
@@ -1320,7 +1320,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.6,
-    "reviewCount": 6118,
+    "reviewCount": 6152,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -1335,7 +1335,7 @@
         "available": true,
         "quantity": 95,
         "onHandQuantity": 0,
-        "leadTimeDays": 24,
+        "leadTimeDays": 23,
         "storeNumber": "149"
       },
       {
@@ -1343,7 +1343,7 @@
         "available": true,
         "quantity": 95,
         "onHandQuantity": 0,
-        "leadTimeDays": 16,
+        "leadTimeDays": 15,
         "storeNumber": "149"
       },
       {
@@ -1360,7 +1360,7 @@
     "availableForDelivery": true,
     "pickupStoreNumber": "149",
     "pickupQuantity": 0,
-    "deliveryLeadTimeDays": 16,
+    "deliveryLeadTimeDays": 15,
     "storeNumber": "0595",
     "inStock": true,
     "imageUrl": "https://mobileimages.lowes.com/productimages/152330d0-41f0-4cbd-be9a-70cec52ffe8c/65163496.jpg",
@@ -1856,7 +1856,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 3,
-    "scrapedAt": "2026-12-27T01:10:42.018Z",
+    "scrapedAt": "2026-12-27T16:48:18.623Z",
     "weight": 362.66,
     "dimensions": {
       "depth": {
@@ -1969,7 +1969,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.6,
-    "reviewCount": 6148,
+    "reviewCount": 6152,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -2506,7 +2506,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 4,
-    "scrapedAt": "2026-12-27T01:10:42.664Z",
+    "scrapedAt": "2026-12-27T16:48:19.017Z",
     "weight": 372.6,
     "dimensions": {
       "depth": {
@@ -2621,7 +2621,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.6,
-    "reviewCount": 399,
+    "reviewCount": 400,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -2636,7 +2636,7 @@
         "available": true,
         "quantity": 7,
         "onHandQuantity": 0,
-        "leadTimeDays": 24,
+        "leadTimeDays": 23,
         "storeNumber": "149"
       },
       {
@@ -2644,7 +2644,7 @@
         "available": true,
         "quantity": 7,
         "onHandQuantity": 0,
-        "leadTimeDays": 16,
+        "leadTimeDays": 15,
         "storeNumber": "149"
       },
       {
@@ -2661,7 +2661,7 @@
     "availableForDelivery": true,
     "pickupStoreNumber": "149",
     "pickupQuantity": 0,
-    "deliveryLeadTimeDays": 16,
+    "deliveryLeadTimeDays": 15,
     "storeNumber": "0595",
     "inStock": true,
     "imageUrl": "https://mobileimages.lowes.com/productimages/45bec465-0505-4dc6-8936-51cbb8355a57/69662792.jpeg",
@@ -3158,7 +3158,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 5,
-    "scrapedAt": "2026-12-27T01:10:42.918Z",
+    "scrapedAt": "2026-12-27T16:48:19.288Z",
     "weight": 357,
     "dimensions": {
       "depth": {
