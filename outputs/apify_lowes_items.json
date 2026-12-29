@@ -34,7 +34,7 @@
       {
         "method": "Pickup",
         "available": true,
-        "quantity": 262,
+        "quantity": 260,
         "onHandQuantity": 0,
         "leadTimeDays": 8,
         "storeNumber": "3461"
@@ -42,7 +42,7 @@
       {
         "method": "Delivery",
         "available": true,
-        "quantity": 364,
+        "quantity": 359,
         "onHandQuantity": 0,
         "leadTimeDays": 2,
         "storeNumber": "3461"
@@ -562,7 +562,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 1,
-    "scrapedAt": "2026-12-28T20:33:22.473Z",
+    "scrapedAt": "2026-12-29T04:08:56.300Z",
     "weight": 385.809,
     "dimensions": {
       "depth": {
@@ -1205,7 +1205,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 2,
-    "scrapedAt": "2026-12-28T20:33:22.264Z",
+    "scrapedAt": "2026-12-29T04:08:56.492Z",
     "weight": 377,
     "dimensions": {
       "depth": {
@@ -1333,7 +1333,7 @@
       {
         "method": "Pickup",
         "available": true,
-        "quantity": 97,
+        "quantity": 96,
         "onHandQuantity": 0,
         "leadTimeDays": 22,
         "storeNumber": "149"
@@ -1341,7 +1341,7 @@
       {
         "method": "Delivery",
         "available": true,
-        "quantity": 97,
+        "quantity": 96,
         "onHandQuantity": 0,
         "leadTimeDays": 16,
         "storeNumber": "149"
@@ -1856,7 +1856,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 3,
-    "scrapedAt": "2026-12-28T20:33:22.645Z",
+    "scrapedAt": "2026-12-29T04:08:56.132Z",
     "weight": 362.66,
     "dimensions": {
       "depth": {
@@ -2506,7 +2506,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 4,
-    "scrapedAt": "2026-12-28T20:33:22.809Z",
+    "scrapedAt": "2026-12-29T04:08:56.823Z",
     "weight": 372.6,
     "dimensions": {
       "depth": {
@@ -3158,7 +3158,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 5,
-    "scrapedAt": "2026-12-28T20:33:22.995Z",
+    "scrapedAt": "2026-12-29T04:08:57.076Z",
     "weight": 357,
     "dimensions": {
       "depth": {
