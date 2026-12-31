@@ -34,7 +34,7 @@
       {
         "method": "Pickup",
         "available": true,
-        "quantity": 282,
+        "quantity": 279,
         "onHandQuantity": 0,
         "leadTimeDays": 8,
         "storeNumber": "3461"
@@ -42,10 +42,10 @@
       {
         "method": "Delivery",
         "available": true,
-        "quantity": 438,
+        "quantity": 387,
         "onHandQuantity": 0,
-        "leadTimeDays": 1,
-        "storeNumber": "3469"
+        "leadTimeDays": 2,
+        "storeNumber": "3461"
       },
       {
         "method": "ExpeditedDelivery",
@@ -61,7 +61,7 @@
     "availableForDelivery": true,
     "pickupStoreNumber": "3461",
     "pickupQuantity": 0,
-    "deliveryLeadTimeDays": 1,
+    "deliveryLeadTimeDays": 2,
     "storeNumber": "0595",
     "inStock": true,
     "imageUrl": "https://mobileimages.lowes.com/productimages/69408e7f-eccb-4150-a013-b40beca7de4d/65137841.jpg",
@@ -562,7 +562,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 1,
-    "scrapedAt": "2026-12-30T17:27:44.616Z",
+    "scrapedAt": "2026-12-31T02:09:39.750Z",
     "weight": 385.809,
     "dimensions": {
       "depth": {
@@ -671,7 +671,9 @@
     "promotionEndsAt": "2026-12-30T23:59:00.000Z",
     "priceScope": "SOS",
     "isDealOfTheDay": false,
-    "promotions": [],
+    "promotions": [
+      "Free Delivery"
+    ],
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.7,
@@ -688,18 +690,18 @@
       {
         "method": "Pickup",
         "available": true,
-        "quantity": 57,
+        "quantity": 55,
         "onHandQuantity": 0,
-        "leadTimeDays": 20,
+        "leadTimeDays": 21,
         "storeNumber": "149"
       },
       {
         "method": "Delivery",
-        "available": false,
-        "quantity": 0,
+        "available": true,
+        "quantity": 55,
         "onHandQuantity": 0,
-        "leadTimeDays": 0,
-        "storeNumber": null
+        "leadTimeDays": 16,
+        "storeNumber": "149"
       },
       {
         "method": "ExpeditedDelivery",
@@ -712,10 +714,10 @@
     ],
     "availableForShipping": false,
     "availableForPickup": true,
-    "availableForDelivery": false,
+    "availableForDelivery": true,
     "pickupStoreNumber": "149",
     "pickupQuantity": 0,
-    "deliveryLeadTimeDays": 0,
+    "deliveryLeadTimeDays": 16,
     "storeNumber": "0595",
     "inStock": true,
     "imageUrl": "https://mobileimages.lowes.com/productimages/2c0e5a2d-f0c9-4aa4-9da0-0ad554b04ec6/95295551.jpeg",
@@ -1203,7 +1205,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 2,
-    "scrapedAt": "2026-12-30T17:27:45.586Z",
+    "scrapedAt": "2026-12-31T02:09:40.035Z",
     "weight": 377,
     "dimensions": {
       "depth": {
@@ -1331,17 +1333,17 @@
       {
         "method": "Pickup",
         "available": true,
-        "quantity": 227,
+        "quantity": 226,
         "onHandQuantity": 0,
-        "leadTimeDays": 20,
+        "leadTimeDays": 21,
         "storeNumber": "149"
       },
       {
         "method": "Delivery",
         "available": true,
-        "quantity": 178,
+        "quantity": 226,
         "onHandQuantity": 0,
-        "leadTimeDays": 15,
+        "leadTimeDays": 16,
         "storeNumber": "149"
       },
       {
@@ -1358,7 +1360,7 @@
     "availableForDelivery": true,
     "pickupStoreNumber": "149",
     "pickupQuantity": 0,
-    "deliveryLeadTimeDays": 15,
+    "deliveryLeadTimeDays": 16,
     "storeNumber": "0595",
     "inStock": true,
     "imageUrl": "https://mobileimages.lowes.com/productimages/152330d0-41f0-4cbd-be9a-70cec52ffe8c/65163496.jpg",
@@ -1854,7 +1856,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 3,
-    "scrapedAt": "2026-12-30T17:27:45.368Z",
+    "scrapedAt": "2026-12-31T02:09:40.330Z",
     "weight": 362.66,
     "dimensions": {
       "depth": {
@@ -1982,17 +1984,17 @@
       {
         "method": "Pickup",
         "available": true,
-        "quantity": 56,
+        "quantity": 52,
         "onHandQuantity": 0,
-        "leadTimeDays": 20,
+        "leadTimeDays": 21,
         "storeNumber": "149"
       },
       {
         "method": "Delivery",
         "available": true,
-        "quantity": 195,
+        "quantity": 52,
         "onHandQuantity": 0,
-        "leadTimeDays": 15,
+        "leadTimeDays": 16,
         "storeNumber": "149"
       },
       {
@@ -2009,7 +2011,7 @@
     "availableForDelivery": true,
     "pickupStoreNumber": "149",
     "pickupQuantity": 0,
-    "deliveryLeadTimeDays": 15,
+    "deliveryLeadTimeDays": 16,
     "storeNumber": "0595",
     "inStock": true,
     "imageUrl": "https://mobileimages.lowes.com/productimages/4492f11d-a93a-4532-87e2-47345140ab93/65157286.jpg",
@@ -2506,7 +2508,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 4,
-    "scrapedAt": "2026-12-30T17:27:45.789Z",
+    "scrapedAt": "2026-12-31T02:09:40.574Z",
     "weight": 372.6,
     "dimensions": {
       "depth": {
@@ -2615,7 +2617,9 @@
     "promotionEndsAt": "2026-12-30T23:59:00.000Z",
     "priceScope": "SOS",
     "isDealOfTheDay": false,
-    "promotions": [],
+    "promotions": [
+      "Free Delivery"
+    ],
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.6,
@@ -2634,16 +2638,16 @@
         "available": true,
         "quantity": 39,
         "onHandQuantity": 0,
-        "leadTimeDays": 20,
+        "leadTimeDays": 21,
         "storeNumber": "149"
       },
       {
         "method": "Delivery",
-        "available": false,
-        "quantity": 0,
+        "available": true,
+        "quantity": 39,
         "onHandQuantity": 0,
-        "leadTimeDays": 0,
-        "storeNumber": null
+        "leadTimeDays": 16,
+        "storeNumber": "149"
       },
       {
         "method": "ExpeditedDelivery",
@@ -2656,10 +2660,10 @@
     ],
     "availableForShipping": false,
     "availableForPickup": true,
-    "availableForDelivery": false,
+    "availableForDelivery": true,
     "pickupStoreNumber": "149",
     "pickupQuantity": 0,
-    "deliveryLeadTimeDays": 0,
+    "deliveryLeadTimeDays": 16,
     "storeNumber": "0595",
     "inStock": true,
     "imageUrl": "https://mobileimages.lowes.com/productimages/45bec465-0505-4dc6-8936-51cbb8355a57/69662792.jpeg",
@@ -3156,7 +3160,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 5,
-    "scrapedAt": "2026-12-30T17:27:45.966Z",
+    "scrapedAt": "2026-12-31T02:09:40.991Z",
     "weight": 357,
     "dimensions": {
       "depth": {
