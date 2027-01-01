@@ -34,7 +34,7 @@
       {
         "method": "Pickup",
         "available": true,
-        "quantity": 279,
+        "quantity": 274,
         "onHandQuantity": 0,
         "leadTimeDays": 7,
         "storeNumber": "3461"
@@ -42,9 +42,9 @@
       {
         "method": "Delivery",
         "available": true,
-        "quantity": 385,
+        "quantity": 380,
         "onHandQuantity": 0,
-        "leadTimeDays": 1,
+        "leadTimeDays": 2,
         "storeNumber": "3461"
       },
       {
@@ -61,7 +61,7 @@
     "availableForDelivery": true,
     "pickupStoreNumber": "3461",
     "pickupQuantity": 0,
-    "deliveryLeadTimeDays": 1,
+    "deliveryLeadTimeDays": 2,
     "storeNumber": "0595",
     "inStock": true,
     "imageUrl": "https://mobileimages.lowes.com/productimages/69408e7f-eccb-4150-a013-b40beca7de4d/65137841.jpg",
@@ -562,7 +562,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 1,
-    "scrapedAt": "2026-12-31T17:42:53.380Z",
+    "scrapedAt": "2027-01-01T02:24:23.617Z",
     "weight": 385.809,
     "dimensions": {
       "depth": {
@@ -692,7 +692,7 @@
         "available": true,
         "quantity": 57,
         "onHandQuantity": 0,
-        "leadTimeDays": 20,
+        "leadTimeDays": 21,
         "storeNumber": "149"
       },
       {
@@ -700,7 +700,7 @@
         "available": true,
         "quantity": 57,
         "onHandQuantity": 0,
-        "leadTimeDays": 15,
+        "leadTimeDays": 16,
         "storeNumber": "149"
       },
       {
@@ -717,7 +717,7 @@
     "availableForDelivery": true,
     "pickupStoreNumber": "149",
     "pickupQuantity": 0,
-    "deliveryLeadTimeDays": 15,
+    "deliveryLeadTimeDays": 16,
     "storeNumber": "0595",
     "inStock": true,
     "imageUrl": "https://mobileimages.lowes.com/productimages/2c0e5a2d-f0c9-4aa4-9da0-0ad554b04ec6/95295551.jpeg",
@@ -1205,7 +1205,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 2,
-    "scrapedAt": "2026-12-31T17:42:48.699Z",
+    "scrapedAt": "2027-01-01T02:24:23.869Z",
     "weight": 377,
     "dimensions": {
       "depth": {
@@ -1333,17 +1333,17 @@
       {
         "method": "Pickup",
         "available": true,
-        "quantity": 226,
+        "quantity": 225,
         "onHandQuantity": 0,
-        "leadTimeDays": 20,
+        "leadTimeDays": 21,
         "storeNumber": "149"
       },
       {
         "method": "Delivery",
         "available": true,
-        "quantity": 226,
+        "quantity": 225,
         "onHandQuantity": 0,
-        "leadTimeDays": 15,
+        "leadTimeDays": 16,
         "storeNumber": "149"
       },
       {
@@ -1360,7 +1360,7 @@
     "availableForDelivery": true,
     "pickupStoreNumber": "149",
     "pickupQuantity": 0,
-    "deliveryLeadTimeDays": 15,
+    "deliveryLeadTimeDays": 16,
     "storeNumber": "0595",
     "inStock": true,
     "imageUrl": "https://mobileimages.lowes.com/productimages/152330d0-41f0-4cbd-be9a-70cec52ffe8c/65163496.jpg",
@@ -1856,7 +1856,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 3,
-    "scrapedAt": "2026-12-31T17:42:48.537Z",
+    "scrapedAt": "2027-01-01T02:24:24.109Z",
     "weight": 362.66,
     "dimensions": {
       "depth": {
@@ -1956,12 +1956,12 @@
     "brand": "Samsung",
     "title": "Bespoke AI Counter-Depth Beverage Center 23-cu ft 4 -Door 36-in Wide French Door Refrigerator Door Within Door, with Dual Ice Maker ( Fingerprint Resistant Stainless Steel ) ENERGY STAR Certified",
     "url": "https://www.lowes.com/pd/Samsung-Counter-depth-22-8-cu-ft-4-Door-Smart-French-Door-Refrigerator-with-Dual-Ice-Maker-and-Door-within-Door-Stainless-Steel-All-Panels-ENERGY-STAR/5013380587",
-    "price": 2499,
+    "price": 2599,
     "priceMax": null,
     "priceIsRange": false,
     "listPrice": 3499,
-    "savingsAmount": 1000,
-    "savingsPercent": 28,
+    "savingsAmount": 900,
+    "savingsPercent": 25,
     "promotionEndsAt": "2027-01-06T23:59:00.000Z",
     "priceScope": "SOS",
     "isDealOfTheDay": false,
@@ -1984,17 +1984,17 @@
       {
         "method": "Pickup",
         "available": true,
-        "quantity": 146,
+        "quantity": 145,
         "onHandQuantity": 0,
-        "leadTimeDays": 20,
+        "leadTimeDays": 21,
         "storeNumber": "149"
       },
       {
         "method": "Delivery",
         "available": true,
-        "quantity": 146,
+        "quantity": 145,
         "onHandQuantity": 0,
-        "leadTimeDays": 15,
+        "leadTimeDays": 16,
         "storeNumber": "149"
       },
       {
@@ -2011,7 +2011,7 @@
     "availableForDelivery": true,
     "pickupStoreNumber": "149",
     "pickupQuantity": 0,
-    "deliveryLeadTimeDays": 15,
+    "deliveryLeadTimeDays": 16,
     "storeNumber": "0595",
     "inStock": true,
     "imageUrl": "https://mobileimages.lowes.com/productimages/4492f11d-a93a-4532-87e2-47345140ab93/65157286.jpg",
@@ -2508,7 +2508,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 4,
-    "scrapedAt": "2026-12-31T17:42:48.943Z",
+    "scrapedAt": "2027-01-01T02:24:24.385Z",
     "weight": 372.6,
     "dimensions": {
       "depth": {
@@ -2638,7 +2638,7 @@
         "available": true,
         "quantity": 39,
         "onHandQuantity": 0,
-        "leadTimeDays": 20,
+        "leadTimeDays": 21,
         "storeNumber": "149"
       },
       {
@@ -2646,7 +2646,7 @@
         "available": true,
         "quantity": 39,
         "onHandQuantity": 0,
-        "leadTimeDays": 15,
+        "leadTimeDays": 16,
         "storeNumber": "149"
       },
       {
@@ -2663,7 +2663,7 @@
     "availableForDelivery": true,
     "pickupStoreNumber": "149",
     "pickupQuantity": 0,
-    "deliveryLeadTimeDays": 15,
+    "deliveryLeadTimeDays": 16,
     "storeNumber": "0595",
     "inStock": true,
     "imageUrl": "https://mobileimages.lowes.com/productimages/45bec465-0505-4dc6-8936-51cbb8355a57/69662792.jpeg",
@@ -3160,7 +3160,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 5,
-    "scrapedAt": "2026-12-31T17:42:49.238Z",
+    "scrapedAt": "2027-01-01T02:24:24.696Z",
     "weight": 357,
     "dimensions": {
       "depth": {
